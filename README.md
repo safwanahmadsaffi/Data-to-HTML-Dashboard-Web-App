@@ -1,4 +1,4 @@
-# 📊 Interactive Sales Analytics Dashboard (2025 Edition)
+# 📊 Interactive Sales Analytics Dashboard (v1 Edition)
 
 A sleek, modern, dark-themed **Sales Analytics Dashboard** designed for real-time visualization of key performance indicators (KPIs), agent performance, and sector analysis. 
 
